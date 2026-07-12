@@ -1,4 +1,3 @@
-```markdown
 # Hi, I'm Sajjad Azizi 👋
 
 - 👀 I’m interested in Linux, networking, virtualization, Python, Ansible, Nornir, Docker, automation and Veeam Backup.
@@ -32,4 +31,3 @@
 AZIZI-Sajjad/AZIZI-Sajjad is a special repository because its README.md
 is displayed directly on the GitHub profile.
 -->
-```
