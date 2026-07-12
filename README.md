@@ -1,33 +1,28 @@
-# Hi, I'm Sajjad Azizi 👋
+- 👋 Hi, I'm @AZIZI-Sajjad
+- 👀 I'm interested in Python, Ansible, Nornir, Automation, Docker, Backup VEEAM
+- 🌱 I'm currently learning CCNA 200-301, Python, Ansible, Nornir, Automation
+- 😍 I have obtained the following certifications: VMware vCenter (2V0-21.20) & NSX-T (2V0-41.20)
+- 💞️ I'm looking to collaborate on Python, Ansible, Nornir, Automation
+- 📫 How to reach me: <!-- ex: LinkedIn / mail pro -->
 
-- 👀 I’m interested in Linux, networking, virtualization, Python, Ansible, Nornir, Docker, automation and Veeam Backup.
-- 🌱 I’m currently improving my skills in CCNA 200-301, Python, Ansible, Nornir, Terraform and network automation.
-- 🎓 I hold the following VMware certifications:
-  - VMware Certified Professional – Data Center Virtualization
-  - VMware NSX-T Data Center
-- 💞️ I’m looking to collaborate on Python, Ansible, Nornir, Terraform, DevOps and infrastructure automation projects.
-- 📫 You can reach me through GitHub or LinkedIn.
-
-## 🐍 GitHub Activity
+### 🐍 Activity
 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/AZIZI-Sajjad/AZIZI-Sajjad/output/github-contribution-grid-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/AZIZI-Sajjad/AZIZI-Sajjad/output/github-snake-dark.svg"
   >
-
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/AZIZI-Sajjad/AZIZI-Sajjad/output/github-contribution-grid-snake.svg"
+    srcset="https://raw.githubusercontent.com/AZIZI-Sajjad/AZIZI-Sajjad/output/github-snake.svg"
   >
-
   <img
     alt="GitHub contribution snake"
-    src="https://raw.githubusercontent.com/AZIZI-Sajjad/AZIZI-Sajjad/output/github-contribution-grid-snake.svg"
+    src="https://raw.githubusercontent.com/AZIZI-Sajjad/AZIZI-Sajjad/output/github-snake.svg"
   >
 </picture>
 
-<!--
-AZIZI-Sajjad/AZIZI-Sajjad is a special repository because its README.md
-is displayed directly on the GitHub profile.
--->
+<!---
+AZIZI-Sajjad/AZIZI-Sajjad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+You can click the Preview link to take a look at your changes.
+--->
