@@ -1,12 +1,15 @@
-- 👋 Hi, I’m @AZIZI-Sajjad
-- 👀 I’m interested in Python, Ansible, Nornir, Automation, Docker, Backup VEEAM, 
-- 🌱 I’m currently learning CCNA 200-301, Python, Ansible, Nornir, Automation
-- 😍 I have obtained the following certifications : VMWARE vCenter (2V0-21.20) & NSX-T (2V0-41.20)
-- 💞️ I’m looking to collaborate on Python, Ansible, Nornir, Automation
-- 📫 How to reach me (Commentaire)
+```markdown
+# Hi, I'm Sajjad Azizi 👋
 
+- 👀 I’m interested in Linux, networking, virtualization, Python, Ansible, Nornir, Docker, automation and Veeam Backup.
+- 🌱 I’m currently improving my skills in CCNA 200-301, Python, Ansible, Nornir, Terraform and network automation.
+- 🎓 I hold the following VMware certifications:
+  - VMware Certified Professional – Data Center Virtualization
+  - VMware NSX-T Data Center
+- 💞️ I’m looking to collaborate on Python, Ansible, Nornir, Terraform, DevOps and infrastructure automation projects.
+- 📫 You can reach me through GitHub or LinkedIn.
 
-### 🐍 Activity
+## 🐍 GitHub Activity
 
 <picture>
   <source
@@ -24,7 +27,9 @@
     src="https://raw.githubusercontent.com/AZIZI-Sajjad/AZIZI-Sajjad/output/github-contribution-grid-snake.svg"
   >
 </picture>
-<!---
-AZIZI-Sajjad/AZIZI-Sajjad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+<!--
+AZIZI-Sajjad/AZIZI-Sajjad is a special repository because its README.md
+is displayed directly on the GitHub profile.
+-->
+```
